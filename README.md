@@ -1,0 +1,2 @@
+# FT6532T_KEYSWITCH
+峰绍ft6532t按键板
